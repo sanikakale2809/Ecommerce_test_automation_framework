@@ -1,0 +1,14 @@
+2026-12-30 22:45:46: INFO: ********** Test Contact Us Started **********
+2026-12-30 22:45:48: INFO: Clicked on Contact Us button
+2026-12-30 22:45:48: INFO: GET IN TOUCH heading verified successfully
+2026-12-30 22:45:48: INFO: Entered Name
+2026-12-30 22:45:48: INFO: Entered Email
+2026-12-30 22:45:49: INFO: Entered Subject
+2026-12-30 22:45:49: INFO: Entered Message
+2026-12-30 22:45:49: INFO: Uploaded File Successfully
+2026-12-30 22:45:49: INFO: Clicked on Submit button
+2026-12-30 22:45:49: INFO: Accepted Confirmation Alert
+2026-12-30 22:45:49: INFO: Success message verified successfully
+2026-12-30 22:45:53: INFO: Clicked on Home button
+2026-12-30 22:45:53: INFO: Home page verified successfully
+2026-12-30 22:45:53: INFO: ********** Test Contact Us Completed Successfully **********
