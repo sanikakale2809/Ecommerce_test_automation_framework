@@ -6,8 +6,14 @@ from selenium.webdriver.support import expected_conditions as EC
 class SignupLoginPage:
 
     __headline="//h2[text()='New User Signup!']"
+    __headline1="//h2[text()='Login to your account']"
+    __emailAdd="(//input[@placeholder='Email Address'])[1]"
+    __LgnPwd="//input[@placeholder='Password']"
+    __LgnBtn="//button[text()='Login']"
+    __loginerror="//p[text()='Your email or password is incorrect!']"
     __NM="//input[@placeholder='Name']"
     __Email="(//input[@placeholder='Email Address'])[2]"
+    __errorEmail="//p[text()='Email Address already exist!']"
     __SgnBtn="//button[text()='Signup']"
     __EAI="//b[text()='Enter Account Information']"
     __TMr="(//div[@class='radio'])[1]"
@@ -45,6 +51,23 @@ class SignupLoginPage:
         actheadline=self.driver.find_element(By.XPATH,self.__headline).text
         return actheadline
 
+    def getheadline1(self):
+        actheadline1=self.driver.find_element(By.XPATH,self.__headline1).text
+        return actheadline1
+
+    def enteremailAdd(self,eValue):
+        self.driver.find_element(By.XPATH,self.__emailAdd).send_keys(eValue)
+
+    def enterPassword(self,pWValue):
+        self.driver.find_element(By.XPATH,self.__LgnPwd).send_keys(pWValue)
+
+    def clickLgnBtn(self):
+        self.driver.find_element(By.XPATH,self.__LgnBtn).click()
+
+    def getloginerror(self):
+        actloginerrortext=self.driver.find_element(By.XPATH,self.__loginerror).text
+        return actloginerrortext
+
     def enterName(self,nmValue):
         self.driver.find_element(By.XPATH,self.__NM).send_keys(nmValue)
 
@@ -53,6 +76,10 @@ class SignupLoginPage:
 
     def clickSignUpBtn(self):
         self.driver.find_element(By.XPATH,self.__SgnBtn).click()
+
+    def geterrorMsg(self):
+        actemailerrormsg=self.driver.find_element(By.XPATH,self.__errorEmail).text
+        return actemailerrormsg
 
     def getEAI(self):
         acttext=self.driver.find_element(By.XPATH,self.__EAI).text

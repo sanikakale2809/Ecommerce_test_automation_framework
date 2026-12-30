@@ -35,7 +35,7 @@ class TestRegisterUser:
         signloginobj.enterName("Bittu")
 
         self.logger.info("Entering user email")
-        signloginobj.enterEmail("bittu1200@gmai.com")
+        signloginobj.enterEmail("bittu1400@gmail.com")
 
         self.logger.info("Clicking on Signup button")
         signloginobj.clickSignUpBtn()

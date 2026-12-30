@@ -1,0 +1,8 @@
+This is a sample text file for testing purposes.
+
+Name: Sanika
+Project: Automation Exercise
+Module: Contact Us Form
+Testing Type: Manual and Automation Testing
+
+This file is uploaded to verify the file upload functionality using Selenium WebDriver and Python.

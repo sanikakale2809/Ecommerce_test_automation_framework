@@ -4,6 +4,8 @@ class HomePage:
 
     __title="(//span[text()='Automation'])[3]"
     __SignLgnBtn="//a[text()=' Signup / Login']"
+    __LogOutBtn="//*[@id='header']/div/div/div/div[2]/div/ul/li[4]/a"
+    __contactBtn="//a[text()=' Contact us']"
 
 
     def __init__(self,driver):
@@ -15,4 +17,9 @@ class HomePage:
 
     def clickSignUpLgnBtn(self):
         self.driver.find_element(By.XPATH,self.__SignLgnBtn).click()
-        
+
+    def clicklogout(self):
+        self.driver.find_element(By.XPATH,self.__LogOutBtn).click()
+
+    def clickContact(self):
+        self.driver.find_element(By.XPATH,self.__contactBtn).click()
