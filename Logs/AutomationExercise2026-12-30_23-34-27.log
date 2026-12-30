@@ -1,0 +1,15 @@
+2026-12-30 23:34:34: INFO: ********** Verify Products Test Started **********
+2026-12-30 23:34:34: INFO: Home Page displayed successfully
+2026-12-30 23:34:34: INFO: Clicked on Products button
+2026-12-30 23:34:43: INFO: All Products page verified successfully
+2026-12-30 23:34:43: INFO: Products list is visible
+2026-12-30 23:34:45: INFO: Clicked View Product of first product
+2026-12-30 23:34:45: INFO: Product details page opened successfully
+2026-12-30 23:34:45: INFO: Product Name:  Blue Top
+2026-12-30 23:34:45: INFO: Category: Category:  Women >  Tops
+2026-12-30 23:34:45: INFO: Price: Rs. 500
+2026-12-30 23:34:45: INFO: Availability: Availability: In StockIn Stock Products
+2026-12-30 23:34:45: INFO: Condition: Condition: New
+2026-12-30 23:34:45: INFO: Brand: Brand: Polo
+2026-12-30 23:34:45: INFO: All product details verified successfully
+2026-12-30 23:34:45: INFO: ********** Verify Products Test Completed Successfully **********
