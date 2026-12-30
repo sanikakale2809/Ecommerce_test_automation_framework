@@ -1,0 +1,30 @@
+2026-12-30 17:26:46: INFO: ********** Test Register User Started **********
+2026-12-30 17:26:46: INFO: Clicking on Signup/Login button
+2026-12-30 17:26:52: INFO: Verifying New User Signup headline
+2026-12-30 17:26:52: INFO: Entering user name
+2026-12-30 17:26:52: INFO: Entering user email
+2026-12-30 17:26:52: INFO: Clicking on Signup button
+2026-12-30 17:26:54: INFO: Verifying Enter Account Information headline
+2026-12-30 17:26:54: INFO: Selecting title
+2026-12-30 17:26:54: INFO: Entering password
+2026-12-30 17:26:55: INFO: Selecting date of birth
+2026-12-30 17:26:55: INFO: Clicking Newsletter checkbox
+2026-12-30 17:26:56: INFO: Clicking Receive Special Offers checkbox
+2026-12-30 17:26:56: INFO: Entering first name
+2026-12-30 17:26:56: INFO: Entering last name
+2026-12-30 17:26:56: INFO: Entering company name
+2026-12-30 17:26:56: INFO: Entering address
+2026-12-30 17:26:57: INFO: Entering second address
+2026-12-30 17:26:57: INFO: Selecting country
+2026-12-30 17:26:57: INFO: Entering state
+2026-12-30 17:26:57: INFO: Entering city
+2026-12-30 17:26:57: INFO: Entering zipcode
+2026-12-30 17:26:57: INFO: Entering mobile number
+2026-12-30 17:26:57: INFO: Clicking on Create Account button
+2026-12-30 17:27:03: INFO: Verifying Account Created message
+2026-12-30 17:27:03: INFO: Clicking Continue button
+2026-12-30 17:27:03: INFO: Verifying user is logged in
+2026-12-30 17:27:17: INFO: Clicking on Delete Account button
+2026-12-30 17:27:19: INFO: Verifying Account Deleted message
+2026-12-30 17:27:19: INFO: Clicking on Continue button after account deletion
+2026-12-30 17:28:12: INFO: ********** Test Register User Completed **********

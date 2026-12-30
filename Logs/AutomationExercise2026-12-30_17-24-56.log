@@ -1,0 +1,6 @@
+2026-12-30 17:25:34: INFO: ********** Test Register User Started **********
+2026-12-30 17:25:34: INFO: Clicking on Signup/Login button
+2026-12-30 17:25:40: INFO: Verifying New User Signup headline
+2026-12-30 17:25:40: INFO: Entering user name
+2026-12-30 17:25:40: INFO: Entering existing user email
+2026-12-30 17:25:40: INFO: Clicking on Signup button

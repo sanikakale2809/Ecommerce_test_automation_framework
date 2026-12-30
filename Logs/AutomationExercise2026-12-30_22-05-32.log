@@ -1,0 +1,7 @@
+2026-12-30 22:05:44: INFO: ******* Test Logout User start********
+2026-12-30 22:05:44: INFO: Clicking on Signup/Login button
+2026-12-30 22:05:50: INFO: Verifying Login to your account headline
+2026-12-30 22:05:50: INFO: Enter Email Address
+2026-12-30 22:05:50: INFO: Enter Password 
+2026-12-30 22:05:50: INFO: Clicking Login button
+2026-12-30 22:05:50: INFO: Verifying user is logged in

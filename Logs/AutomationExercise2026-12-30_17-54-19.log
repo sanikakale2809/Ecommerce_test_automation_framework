@@ -1,0 +1,10 @@
+2026-12-30 17:54:26: INFO: *********** Test Login User Start With Correct Email And Password ***********
+2026-12-30 17:54:26: INFO: Clicking on Signup/Login button
+2026-12-30 17:54:31: INFO: Verifying Login to your account headline
+2026-12-30 17:54:31: INFO: Enter Email Address
+2026-12-30 17:54:31: INFO: Enter Password 
+2026-12-30 17:54:31: INFO: Clicking Login button
+2026-12-30 17:54:36: INFO: Verifying user is logged in
+2026-12-30 17:54:36: INFO: Clicking on Delete Account button
+2026-12-30 17:54:36: INFO: Verifying Account Deleted message
+2026-12-30 17:54:42: INFO: ********** Test Login User with correct email and password Completed **********
