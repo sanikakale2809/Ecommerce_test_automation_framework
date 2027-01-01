@@ -1,0 +1,10 @@
+2026-12-31 17:23:38: INFO: ********** Search Product Test Started **********
+2026-12-31 17:23:38: INFO: Home Page verified successfully
+2026-12-31 17:23:43: INFO: Clicked on Products button
+2026-12-31 17:23:43: INFO: ALL PRODUCTS page verified successfully
+2026-12-31 17:23:43: INFO: Entered product name in search field
+2026-12-31 17:23:45: INFO: Clicked on Search button
+2026-12-31 17:23:45: INFO: SEARCHED PRODUCTS heading verified successfully
+2026-12-31 17:23:45: INFO: Searched products displayed successfully. Total products: 1
+2026-12-31 17:23:45: INFO: Searched product verified successfully
+2026-12-31 17:23:45: INFO: ********** Search Product Test Completed Successfully **********

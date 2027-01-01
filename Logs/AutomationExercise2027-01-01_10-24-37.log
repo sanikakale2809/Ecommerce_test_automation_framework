@@ -1,0 +1,9 @@
+2027-01-01 10:24:43: INFO: ********** Verify Subscription in Cart Page Test Started **********
+2027-01-01 10:24:43: INFO: Home Page displayed successfully
+2027-01-01 10:24:43: INFO: Scrolled to footer successfully
+2027-01-01 10:24:43: INFO: SUBSCRIPTION text verified successfully
+2027-01-01 10:24:44: INFO: Entered email address in subscription field
+2027-01-01 10:24:49: INFO: Clicked on subscription arrow button
+2027-01-01 10:24:49: INFO: Actual subscription message: You have been successfully subscribed!
+2027-01-01 10:24:49: INFO: Subscription success message verified successfully
+2027-01-01 10:24:49: INFO: ********** Verify Subscription in Cart Page Test Completed Successfully **********
